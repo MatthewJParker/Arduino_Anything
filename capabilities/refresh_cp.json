@@ -1,0 +1,22 @@
+{
+    "dashboard": {
+        "states": [],
+        "actions": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "pushButton",
+            "pushButton": {
+		"label": "{{info.value}}",
+                "command": "push"
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [],
+        "actions": []
+    },
+    "id": "wanderdream36822.refreshv1",
+    "version": 1
+}

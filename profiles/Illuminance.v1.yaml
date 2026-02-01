@@ -1,0 +1,29 @@
+name: Illuminance.v1
+components:
+- id: main
+  capabilities:
+  - id: illuminanceMeasurement
+    version: 1
+  - id: refresh
+    version: 1
+  categories:
+  - name: LightSensor
+preferences:
+  - title: "pin1"
+    name: pin1
+    description: "Illuminance sensor I2C address"
+    preferenceType: enumeration
+    required: true
+    definition:
+      options:
+        35: "ADD Pin to GND (0x23)"
+        92: "ADD Pin to VCC (0x5C)"
+      default: 35
+  - title: "onTime"
+    name: onTime
+    description: "Amount of seconds/10 that measurement is made"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 255
+      default: 0

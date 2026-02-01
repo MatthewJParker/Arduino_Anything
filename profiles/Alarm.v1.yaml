@@ -1,0 +1,73 @@
+name: Alarm.v1
+components:
+- id: main
+  capabilities:
+  - id: alarm
+    version: 1
+  - id: refresh
+    version: 1
+    config:
+      values:
+        - key: "alarm.value"
+          enabledValues:
+            - 'off'
+            - siren
+        - key: "{{enumCommands}}"
+          enabledValues:
+            - 'off'
+            - siren
+  categories:
+  - name: Siren
+preferences:
+  - title: "pin1"
+    name: pin1
+    description: "Strobe output pin"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 53
+      default: 0
+  - title: "pin2"
+    name: pin2
+    description: "Siren output pin"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 53
+      default: 0
+  - title: "invertLogic"
+    name: invertLogic
+    descrption: "True reverses the on (High) and off (Low) (For both)"
+    preferenceType: boolean
+    definition:
+      default: false
+  - title: "noCycles"
+    name: noCycles
+    description: "Number of times to repeat on/off Siren (when On), 0 equals never"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 100
+      default: 0
+  - title: "onTime"
+    name: onTime
+    description: "Amount of seconds/10 that the alarm is on, 0 stays on (Siren remains on)"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 255
+      default: 0
+  - title: "offTime"
+    name: offTime
+    description: "Amount of seconds/10 that the alarm is off, 0 equals not set (Siren remains on)"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 255
+      default: 0
+  - title: "startingState"
+    name: startingState
+    description: "The state that starts when the driver is reset"
+    preferenceType: boolean
+    definition:
+      default: false

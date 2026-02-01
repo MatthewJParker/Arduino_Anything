@@ -1,0 +1,339 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{deviceSetCommand.value}}"
+            }
+        ],
+        "actions": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "list",
+            "list": {
+                "command": {
+                    "name": "setdeviceSetCommand",
+                    "alternatives": [
+                        {
+                            "key": "Unassigned",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Unassigned.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Water",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Water.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "Illuminance",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Illuminance.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "TempHumid",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Smoke.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Smoke",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Motion.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Motion",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Motion.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Contact",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Contact.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "DoorControl",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.DoorControl.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Button",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Button.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "CarbonMonoxide",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.CarbonMonoxide.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "RelaySwitch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.RelaySwitch.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Switch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Switch.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Alarm",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Alarm.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "DimmerSwitch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.DimmerSwitch.label}}",
+                            "type": "inactive"
+                        }
+                    ],
+                    "argumentType": "string"
+                },
+                "state": {
+                    "value": "deviceSetCommand.value",
+                    "valueType": "string",
+                    "alternatives": [
+                        {
+                            "key": "Unassigned",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Unassigned.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Water",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Water.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "Illuminance",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Illuminance.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "TempHumid",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Smoke.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Smoke",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Motion.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Motion",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Motion.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Contact",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Contact.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "DoorControl",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.DoorControl.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Button",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Button.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "CarbonMonoxide",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.CarbonMonoxide.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "RelaySwitch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.RelaySwitch.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Switch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Switch.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Alarm",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Alarm.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "DimmerSwitch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.DimmerSwitch.label}}",
+                            "type": "inactive"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "Unassigned",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Unassigned.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Water",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Water.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "Illuminance",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Illuminance.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "TempHumid",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Smoke.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Smoke",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Motion.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Motion",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Motion.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Contact",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Contact.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "DoorControl",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.DoorControl.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Button",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Button.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "CarbonMonoxide",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.CarbonMonoxide.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "RelaySwitch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.RelaySwitch.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Switch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Switch.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Alarm",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Alarm.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "DimmerSwitch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.DimmerSwitch.label}}",
+                            "type": "inactive"
+                        }
+                    ],
+                    "value": "deviceSetCommand.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "Unassigned",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Unassigned.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Water",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Water.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "Illuminance",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Illuminance.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "TempHumid",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Smoke.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Smoke",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Motion.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Motion",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Motion.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Contact",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Contact.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "DoorControl",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.DoorControl.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Button",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Button.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "CarbonMonoxide",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.CarbonMonoxide.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "RelaySwitch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.RelaySwitch.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Switch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Switch.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "Alarm",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.Alarm.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "DimmerSwitch",
+                            "value": "{{i18n.attributes.deviceSetCommand.i18n.value.DimmerSwitch.label}}",
+                            "type": "inactive"
+                        }
+                    ],
+                    "command": "setdeviceSetCommand",
+                    "argumentType": "string"
+                }
+            }
+        ]
+    },
+    "id": "wanderdream36822.deviceSetCommand",
+    "version": 1
+}

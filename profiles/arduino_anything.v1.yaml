@@ -1,0 +1,17 @@
+# hello-world-profile
+name: arduino_anything.v1
+components:
+- id: main
+  capabilities:
+  - id: presenceSensor
+    version: 1
+  - id: partyvoice23922.infotable
+    version: 1
+  - id: wanderdream36822.deviceSetCommandV1
+    version: 1
+  - id: momentary
+    version: 1
+  - id: refresh
+    version: 1
+  categories:
+  - name: PresenceSensor

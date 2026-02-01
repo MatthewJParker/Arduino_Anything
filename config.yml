@@ -1,0 +1,5 @@
+name: 'Arduino Anything'
+packageKey: 'com.smartthings.arduinoanything'
+permissions:
+  lan: {}
+  discovery: {}

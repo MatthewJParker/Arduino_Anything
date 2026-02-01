@@ -1,0 +1,41 @@
+name: TempHumid.v1
+components:
+- id: main
+  capabilities:
+  - id: temperatureMeasurement
+    version: 1
+  - id: relativeHumidityMeasurement
+    version: 1
+  - id: refresh
+    version: 1
+  categories:
+  - name: TempSensor
+preferences:
+  - title: "pin1"
+    name: pin1
+    description: "Data input pin HL22"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 53
+      default: 0
+  - title: "onTime"
+    name: onTime
+    description: "Amount of seconds/10 that the switch is on, 0 equals not set"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 255
+      default: 0
+  - title: "invertLogic"
+    name: invertLogic
+    descrption: "True reverses the on (High) and off (Low) (For both pin1 and pin2)"
+    preferenceType: boolean
+    definition:
+      default: false
+  - title: "startingState"
+    name: startingState
+    description: "Off = Input Pullup, on = Input"
+    preferenceType: boolean
+    definition:
+      default: false

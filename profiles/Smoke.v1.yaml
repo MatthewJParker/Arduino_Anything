@@ -1,0 +1,47 @@
+name: Smoke.v1
+components:
+- id: main
+  capabilities:
+  - id: smokeDetector
+    version: 1
+  - id: refresh
+    version: 1
+  categories:
+  - name: SmokeDetector
+preferences:
+  - title: "pin1"
+    name: pin1
+    description: "Smoke Detector input pin"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 53
+      default: 0
+  - title: "pin2"
+    name: pin2
+    description: "Smoke test input pin"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 53
+      default: 0
+  - title: "invertLogic"
+    name: invertLogic
+    descrption: "True reverses the on (High) and off (Low) (For both pin1 and pin2)"
+    preferenceType: boolean
+    definition:
+      default: false
+  - title: "onTime"
+    name: onTime
+    description: "Amount of seconds/10 that the alarm is on until it is cleared"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 255
+      default: 0
+  - title: "startingState"
+    name: startingState
+    description: "Off = Input Pullup, on = Input"
+    preferenceType: boolean
+    definition:
+      default: false

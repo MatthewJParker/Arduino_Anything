@@ -1,0 +1,30 @@
+{
+    "id": "wanderdream36822.refreshv1",
+    "version": 1,
+    "status": "proposed",
+    "name": "refreshv1",
+    "ephemeral": false,
+    "attributes": {
+        "info": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        }
+    },
+    "commands": {
+        "push": {
+            "name": "push",
+            "arguments": []
+        }
+    }
+}

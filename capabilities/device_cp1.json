@@ -1,0 +1,139 @@
+{
+    "dashboard": {
+        "states": [
+            {
+                "label": "{{effectsSetCommand.value}}"
+            }
+        ],
+        "actions": []
+    },
+    "detailView": [
+        {
+            "label": "{{i18n.label}}",
+            "displayType": "list",
+            "list": {
+                "command": {
+                    "name": "setEffectsSetCommand",
+                    "alternatives": [
+                        {
+                            "key": "Inactive",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.Inactive.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "BlinkON",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkON.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "BlinkSlow",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkSlow.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "BlinkCustom",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkCustom.label}}",
+                            "type": "inactive"
+                        }
+                    ],
+                    "argumentType": "string"
+                },
+                "state": {
+                    "value": "effectsSetCommand.value",
+                    "valueType": "string",
+                    "alternatives": [
+                        {
+                            "key": "Inactive",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.Inactive.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "BlinkON",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkON.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "BlinkSlow",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkSlow.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "BlinkCustom",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkCustom.label}}",
+                            "type": "inactive"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "automation": {
+        "conditions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "Inactive",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.Inactive.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "BlinkON",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkON.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "BlinkSlow",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkSlow.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "BlinkCustom",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkCustom.label}}",
+                            "type": "inactive"
+                        }
+                    ],
+                    "value": "effectsSetCommand.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "{{i18n.label}}",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "Inactive",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.Inactive.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "BlinkON",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkON.label}}",
+                            "type": "active"
+                        },
+                        {
+                            "key": "BlinkSlow",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkSlow.label}}",
+                            "type": "inactive"
+                        },
+                        {
+                            "key": "BlinkCustom",
+                            "value": "{{i18n.attributes.effectsSetCommand.i18n.value.BlinkCustom.label}}",
+                            "type": "inactive"
+                        }
+                    ],
+                    "command": "setEffectsSetCommand",
+                    "argumentType": "string"
+                }
+            }
+        ]
+    },
+    "id": "legendabsolute60149.effectsSetCommand",
+    "version": 1
+}

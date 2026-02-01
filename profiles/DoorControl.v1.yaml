@@ -1,0 +1,63 @@
+name: DoorControl.v1
+components:
+- id: main
+  capabilities:
+  - id: doorControl
+    version: 1
+  - id: refresh
+    version: 1
+  categories:
+  - name: Door
+preferences:
+  - title: "pin1"
+    name: pin1
+    description: "Door Switch"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 53
+      default: 0
+  - title: "pin2"
+    name: pin2
+    description: "Door Sensor"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 53
+      default: 0
+  - title: "invertLogic"
+    name: invertLogic
+    descrption: "True reverses the on (High) and off (Low) (For the Switch)"
+    preferenceType: boolean
+    definition:
+      default: false
+  - title: "noCycles"
+    name: noCycles
+    description: "Unused"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 100
+      default: 0
+  - title: "onTime"
+    name: onTime
+    description: "Amount of seconds/10 that the switch is on, 0 disables switch"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 255
+      default: 0
+  - title: "offTime"
+    name: offTime
+    description: "Unused"
+    preferenceType: integer
+    definition:
+      minimum: 0
+      maximum: 255
+      default: 0
+  - title: "startingState"
+    name: startingState
+    description: "Invert the state of open and closed"
+    preferenceType: boolean
+    definition:
+      default: false
